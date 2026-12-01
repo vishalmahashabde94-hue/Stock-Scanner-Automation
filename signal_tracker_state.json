@@ -1,42 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "TIINDIA.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-02",
-      "entry_price": 2170.0,
-      "peak_pct": 8.23,
-      "trough_pct": -2.3,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "TRITURBINE.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-02",
-      "entry_price": 493.0,
-      "peak_pct": 4.48,
-      "trough_pct": -9.17,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "DIXON.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-02",
-      "entry_price": 12365.0,
-      "peak_pct": 8.29,
-      "trough_pct": -11.04,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "NH.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-02",
-      "entry_price": 1838.9,
-      "peak_pct": 8.96,
-      "trough_pct": -6.45,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "BALUFORGE.NS",
       "signal": "Buy Now",
       "signal_date": "2026-11-03",
@@ -913,6 +877,58 @@
       "close_price": 305.25,
       "final_pct": 6.58,
       "days_held": 31
+    },
+    {
+      "symbol": "TIINDIA.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-02",
+      "entry_price": 2170.0,
+      "peak_pct": 8.23,
+      "trough_pct": -2.3,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-02",
+      "close_price": 2348.5,
+      "final_pct": 8.23,
+      "days_held": 30
+    },
+    {
+      "symbol": "TRITURBINE.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-02",
+      "entry_price": 493.0,
+      "peak_pct": 4.48,
+      "trough_pct": -9.17,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-02",
+      "close_price": 458.65,
+      "final_pct": -6.97,
+      "days_held": 30
+    },
+    {
+      "symbol": "DIXON.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-02",
+      "entry_price": 12365.0,
+      "peak_pct": 8.29,
+      "trough_pct": -11.04,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-02",
+      "close_price": 13049.0,
+      "final_pct": 5.53,
+      "days_held": 30
+    },
+    {
+      "symbol": "NH.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-02",
+      "entry_price": 1838.9,
+      "peak_pct": 8.96,
+      "trough_pct": -6.45,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-02",
+      "close_price": 1998.0,
+      "final_pct": 8.65,
+      "days_held": 30
     }
   ],
   "schema_version": 3
