@@ -32,7 +32,7 @@
       "signal": "Aggressive Accumulation",
       "signal_date": "2026-11-05",
       "entry_price": 394.6,
-      "peak_pct": 4.27,
+      "peak_pct": 5.56,
       "trough_pct": -0.23,
       "checkpoint_reported": true
     },
@@ -59,7 +59,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-11-11",
       "entry_price": 723.4,
-      "peak_pct": 3.86,
+      "peak_pct": 5.21,
       "trough_pct": -0.8,
       "checkpoint_reported": true
     },
@@ -159,7 +159,7 @@
       "signal_date": "2026-11-25",
       "entry_price": 437.1,
       "peak_pct": 0.69,
-      "trough_pct": -2.79,
+      "trough_pct": -3.28,
       "checkpoint_reported": false
     },
     {
@@ -167,7 +167,7 @@
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
       "entry_price": 220.44,
-      "peak_pct": 0.35,
+      "peak_pct": 2.34,
       "trough_pct": -2.37,
       "checkpoint_reported": false
     },
@@ -176,7 +176,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-11-27",
       "entry_price": 3753.9,
-      "peak_pct": 0.43,
+      "peak_pct": 0.56,
       "trough_pct": -2.87,
       "checkpoint_reported": false
     },
@@ -187,6 +187,15 @@
       "entry_price": 825.7,
       "peak_pct": 0.0,
       "trough_pct": -16.66,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "METROBRAND.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-02",
+      "entry_price": 826.3,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
