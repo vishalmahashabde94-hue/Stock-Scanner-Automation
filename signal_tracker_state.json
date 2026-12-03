@@ -1,24 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "BALUFORGE.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-03",
-      "entry_price": 487.3,
-      "peak_pct": 13.09,
-      "trough_pct": -0.12,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "GODFRYPHLP.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-03",
-      "entry_price": 1739.3,
-      "peak_pct": 10.96,
-      "trough_pct": -0.25,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "HDFCBANK.NS",
       "signal": "Accumulate",
       "signal_date": "2026-11-04",
@@ -32,7 +14,7 @@
       "signal": "Aggressive Accumulation",
       "signal_date": "2026-11-05",
       "entry_price": 394.6,
-      "peak_pct": 5.56,
+      "peak_pct": 6.32,
       "trough_pct": -0.23,
       "checkpoint_reported": true
     },
@@ -167,7 +149,7 @@
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
       "entry_price": 220.44,
-      "peak_pct": 2.34,
+      "peak_pct": 2.73,
       "trough_pct": -2.37,
       "checkpoint_reported": false
     },
@@ -194,6 +176,15 @@
       "signal": "Buy Now",
       "signal_date": "2026-12-02",
       "entry_price": 826.3,
+      "peak_pct": 0.0,
+      "trough_pct": -0.16,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "JSWENERGY.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-03",
+      "entry_price": 505.25,
       "peak_pct": 0.0,
       "trough_pct": 0.0,
       "checkpoint_reported": false
@@ -937,6 +928,32 @@
       "close_date": "2026-12-02",
       "close_price": 1998.0,
       "final_pct": 8.65,
+      "days_held": 30
+    },
+    {
+      "symbol": "BALUFORGE.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-03",
+      "entry_price": 487.3,
+      "peak_pct": 13.09,
+      "trough_pct": -0.12,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-03",
+      "close_price": 525.85,
+      "final_pct": 7.91,
+      "days_held": 30
+    },
+    {
+      "symbol": "GODFRYPHLP.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-03",
+      "entry_price": 1739.3,
+      "peak_pct": 10.96,
+      "trough_pct": -0.25,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-03",
+      "close_price": 1873.0,
+      "final_pct": 7.69,
       "days_held": 30
     }
   ],
