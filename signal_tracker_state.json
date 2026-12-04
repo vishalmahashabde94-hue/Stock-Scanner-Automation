@@ -1,33 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "BEL.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-05",
-      "entry_price": 394.6,
-      "peak_pct": 7.5,
-      "trough_pct": -0.23,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "M&M.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-05",
-      "entry_price": 3111.6,
-      "peak_pct": 13.93,
-      "trough_pct": 0.0,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "BANCOINDIA.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-05",
-      "entry_price": 620.55,
-      "peak_pct": 14.63,
-      "trough_pct": -3.6,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "TITAGARH.NS",
       "signal": "Buy Now",
       "signal_date": "2026-11-11",
@@ -79,7 +52,7 @@
       "entry_price": 953.05,
       "peak_pct": 1.0,
       "trough_pct": -3.58,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "AXISBANK.NS",
@@ -958,6 +931,45 @@
       "close_date": "2026-12-04",
       "close_price": 862.0,
       "final_pct": 16.93,
+      "days_held": 30
+    },
+    {
+      "symbol": "BEL.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-05",
+      "entry_price": 394.6,
+      "peak_pct": 7.5,
+      "trough_pct": -0.23,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-05",
+      "close_price": 424.2,
+      "final_pct": 7.5,
+      "days_held": 30
+    },
+    {
+      "symbol": "M&M.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-05",
+      "entry_price": 3111.6,
+      "peak_pct": 13.93,
+      "trough_pct": 0.0,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-05",
+      "close_price": 3391.0,
+      "final_pct": 8.98,
+      "days_held": 30
+    },
+    {
+      "symbol": "BANCOINDIA.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-05",
+      "entry_price": 620.55,
+      "peak_pct": 14.63,
+      "trough_pct": -3.6,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-05",
+      "close_price": 692.95,
+      "final_pct": 11.67,
       "days_held": 30
     }
   ],
