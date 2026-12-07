@@ -15,7 +15,7 @@
       "signal_date": "2026-11-12",
       "entry_price": 453.25,
       "peak_pct": 0.0,
-      "trough_pct": -7.24,
+      "trough_pct": -7.81,
       "checkpoint_reported": true
     },
     {
@@ -41,7 +41,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-11-19",
       "entry_price": 1729.2,
-      "peak_pct": 5.96,
+      "peak_pct": 6.52,
       "trough_pct": -2.59,
       "checkpoint_reported": true
     },
@@ -50,7 +50,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-11-20",
       "entry_price": 953.05,
-      "peak_pct": 1.0,
+      "peak_pct": 4.35,
       "trough_pct": -3.58,
       "checkpoint_reported": true
     },
@@ -59,9 +59,9 @@
       "signal": "Buy Now",
       "signal_date": "2026-11-21",
       "entry_price": 1380.8,
-      "peak_pct": 4.72,
+      "peak_pct": 5.3,
       "trough_pct": -0.05,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "HAVELLS.NS",
@@ -69,7 +69,7 @@
       "signal_date": "2026-11-23",
       "entry_price": 1184.0,
       "peak_pct": 2.28,
-      "trough_pct": -6.24,
+      "trough_pct": -6.27,
       "checkpoint_reported": false
     },
     {
@@ -77,7 +77,7 @@
       "signal": "Aggressive Accumulation",
       "signal_date": "2026-11-23",
       "entry_price": 187.29,
-      "peak_pct": 4.94,
+      "peak_pct": 7.27,
       "trough_pct": -0.85,
       "checkpoint_reported": false
     },
@@ -95,7 +95,7 @@
       "signal": "Aggressive Accumulation",
       "signal_date": "2026-11-25",
       "entry_price": 1130.0,
-      "peak_pct": 4.81,
+      "peak_pct": 8.13,
       "trough_pct": -2.35,
       "checkpoint_reported": false
     },
@@ -113,7 +113,7 @@
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
       "entry_price": 220.44,
-      "peak_pct": 3.9,
+      "peak_pct": 5.19,
       "trough_pct": -2.37,
       "checkpoint_reported": false
     },
@@ -150,7 +150,25 @@
       "signal_date": "2026-12-03",
       "entry_price": 505.25,
       "peak_pct": 0.0,
-      "trough_pct": -1.53,
+      "trough_pct": -3.02,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "MAZDOCK.NS",
+      "signal": "Accumulate",
+      "signal_date": "2026-12-07",
+      "entry_price": 1940.0,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "NATCOPHARM.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-12-07",
+      "entry_price": 813.35,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
