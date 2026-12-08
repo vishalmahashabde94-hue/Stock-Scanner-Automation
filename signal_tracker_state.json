@@ -15,7 +15,7 @@
       "signal_date": "2026-11-12",
       "entry_price": 453.25,
       "peak_pct": 0.0,
-      "trough_pct": -7.81,
+      "trough_pct": -7.96,
       "checkpoint_reported": true
     },
     {
@@ -70,7 +70,7 @@
       "entry_price": 1184.0,
       "peak_pct": 2.28,
       "trough_pct": -6.27,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "WIPRO.NS",
@@ -79,7 +79,7 @@
       "entry_price": 187.29,
       "peak_pct": 7.27,
       "trough_pct": -0.85,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "JWL.NS",
@@ -113,7 +113,7 @@
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
       "entry_price": 220.44,
-      "peak_pct": 5.19,
+      "peak_pct": 5.8,
       "trough_pct": -2.37,
       "checkpoint_reported": false
     },
@@ -141,7 +141,7 @@
       "signal_date": "2026-12-02",
       "entry_price": 826.3,
       "peak_pct": 0.0,
-      "trough_pct": -0.16,
+      "trough_pct": -0.72,
       "checkpoint_reported": false
     },
     {
@@ -150,7 +150,7 @@
       "signal_date": "2026-12-03",
       "entry_price": 505.25,
       "peak_pct": 0.0,
-      "trough_pct": -3.02,
+      "trough_pct": -3.41,
       "checkpoint_reported": false
     },
     {
@@ -159,7 +159,7 @@
       "signal_date": "2026-12-07",
       "entry_price": 1940.0,
       "peak_pct": 0.0,
-      "trough_pct": 0.0,
+      "trough_pct": -0.26,
       "checkpoint_reported": false
     },
     {
@@ -168,7 +168,7 @@
       "signal_date": "2026-12-07",
       "entry_price": 813.35,
       "peak_pct": 0.0,
-      "trough_pct": 0.0,
+      "trough_pct": -0.34,
       "checkpoint_reported": false
     }
   ],
