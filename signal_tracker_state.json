@@ -88,7 +88,7 @@
       "entry_price": 222.46,
       "peak_pct": 7.3,
       "trough_pct": -16.66,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "INFY.NS",
@@ -97,7 +97,7 @@
       "entry_price": 1130.0,
       "peak_pct": 10.87,
       "trough_pct": -2.35,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "VBL.NS",
@@ -106,7 +106,7 @@
       "entry_price": 437.1,
       "peak_pct": 2.24,
       "trough_pct": -3.28,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "BLS.NS",
