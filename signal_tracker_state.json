@@ -1,21 +1,12 @@
 {
   "tracking": [
     {
-      "symbol": "TITAGARH.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-11",
-      "entry_price": 723.4,
-      "peak_pct": 5.21,
-      "trough_pct": -0.94,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "TRANSRAILL.NS",
       "signal": "Accumulate",
       "signal_date": "2026-11-12",
       "entry_price": 453.25,
       "peak_pct": 0.0,
-      "trough_pct": -8.27,
+      "trough_pct": -9.44,
       "checkpoint_reported": true
     },
     {
@@ -69,7 +60,7 @@
       "signal_date": "2026-11-23",
       "entry_price": 1184.0,
       "peak_pct": 2.28,
-      "trough_pct": -7.91,
+      "trough_pct": -9.0,
       "checkpoint_reported": true
     },
     {
@@ -105,7 +96,7 @@
       "signal_date": "2026-11-25",
       "entry_price": 437.1,
       "peak_pct": 2.24,
-      "trough_pct": -3.52,
+      "trough_pct": -3.73,
       "checkpoint_reported": true
     },
     {
@@ -115,7 +106,7 @@
       "entry_price": 220.44,
       "peak_pct": 6.97,
       "trough_pct": -2.37,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "KEI.NS",
@@ -141,7 +132,7 @@
       "signal_date": "2026-12-02",
       "entry_price": 826.3,
       "peak_pct": 0.2,
-      "trough_pct": -0.72,
+      "trough_pct": -0.79,
       "checkpoint_reported": false
     },
     {
@@ -150,7 +141,7 @@
       "signal_date": "2026-12-03",
       "entry_price": 505.25,
       "peak_pct": 0.0,
-      "trough_pct": -5.33,
+      "trough_pct": -5.58,
       "checkpoint_reported": false
     },
     {
@@ -159,7 +150,7 @@
       "signal_date": "2026-12-07",
       "entry_price": 1940.0,
       "peak_pct": 0.41,
-      "trough_pct": -1.37,
+      "trough_pct": -2.25,
       "checkpoint_reported": false
     },
     {
@@ -168,7 +159,7 @@
       "signal_date": "2026-12-07",
       "entry_price": 813.35,
       "peak_pct": 1.67,
-      "trough_pct": -0.34,
+      "trough_pct": -0.35,
       "checkpoint_reported": false
     },
     {
@@ -177,7 +168,7 @@
       "signal_date": "2026-12-08",
       "entry_price": 264.3,
       "peak_pct": 0.0,
-      "trough_pct": -3.22,
+      "trough_pct": -3.76,
       "checkpoint_reported": false
     },
     {
@@ -1006,6 +997,19 @@
       "close_date": "2026-12-05",
       "close_price": 692.95,
       "final_pct": 11.67,
+      "days_held": 30
+    },
+    {
+      "symbol": "TITAGARH.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-11",
+      "entry_price": 723.4,
+      "peak_pct": 5.21,
+      "trough_pct": -0.94,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-11",
+      "close_price": 716.7,
+      "final_pct": -0.93,
       "days_held": 30
     }
   ],
