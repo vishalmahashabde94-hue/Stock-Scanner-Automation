@@ -1,24 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "TRANSRAILL.NS",
-      "signal": "Accumulate",
-      "signal_date": "2026-11-12",
-      "entry_price": 453.25,
-      "peak_pct": 0.0,
-      "trough_pct": -9.51,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "ANANTRAJ.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-12",
-      "entry_price": 486.45,
-      "peak_pct": 0.0,
-      "trough_pct": -9.15,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "ENRIN.NS",
       "signal": "Buy Now",
       "signal_date": "2026-11-13",
@@ -115,7 +97,7 @@
       "entry_price": 3753.9,
       "peak_pct": 3.76,
       "trough_pct": -2.87,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "WAAREERTL.NS",
@@ -124,7 +106,7 @@
       "entry_price": 825.7,
       "peak_pct": 0.0,
       "trough_pct": -16.66,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "METROBRAND.NS",
@@ -1010,6 +992,32 @@
       "close_date": "2026-12-11",
       "close_price": 716.7,
       "final_pct": -0.93,
+      "days_held": 30
+    },
+    {
+      "symbol": "TRANSRAILL.NS",
+      "signal": "Accumulate",
+      "signal_date": "2026-11-12",
+      "entry_price": 453.25,
+      "peak_pct": 0.0,
+      "trough_pct": -9.51,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-12",
+      "close_price": 415.75,
+      "final_pct": -8.27,
+      "days_held": 30
+    },
+    {
+      "symbol": "ANANTRAJ.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-12",
+      "entry_price": 486.45,
+      "peak_pct": 0.0,
+      "trough_pct": -9.15,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-12",
+      "close_price": 454.3,
+      "final_pct": -6.61,
       "days_held": 30
     }
   ],
