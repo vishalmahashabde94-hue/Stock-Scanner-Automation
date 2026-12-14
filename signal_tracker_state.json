@@ -1,15 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "ENRIN.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-13",
-      "entry_price": 2962.3,
-      "peak_pct": 15.38,
-      "trough_pct": -0.62,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "BHARATFORG.NS",
       "signal": "Buy Now",
       "signal_date": "2026-11-19",
@@ -86,7 +77,7 @@
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
       "entry_price": 220.44,
-      "peak_pct": 7.5,
+      "peak_pct": 9.1,
       "trough_pct": -2.37,
       "checkpoint_reported": true
     },
@@ -140,7 +131,7 @@
       "signal": "Aggressive Accumulation",
       "signal_date": "2026-12-07",
       "entry_price": 813.35,
-      "peak_pct": 1.67,
+      "peak_pct": 4.0,
       "trough_pct": -0.55,
       "checkpoint_reported": false
     },
@@ -150,7 +141,7 @@
       "signal_date": "2026-12-08",
       "entry_price": 264.3,
       "peak_pct": 0.0,
-      "trough_pct": -4.79,
+      "trough_pct": -5.13,
       "checkpoint_reported": false
     },
     {
@@ -160,6 +151,24 @@
       "entry_price": 680.0,
       "peak_pct": 0.0,
       "trough_pct": -8.93,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "ENDURANCE.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-14",
+      "entry_price": 2970.4,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "BALUFORGE.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-14",
+      "entry_price": 526.7,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
@@ -1019,6 +1028,19 @@
       "close_price": 454.3,
       "final_pct": -6.61,
       "days_held": 30
+    },
+    {
+      "symbol": "ENRIN.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-13",
+      "entry_price": 2962.3,
+      "peak_pct": 15.38,
+      "trough_pct": -0.62,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-14",
+      "close_price": 3390.0,
+      "final_pct": 14.44,
+      "days_held": 31
     }
   ],
   "schema_version": 3
