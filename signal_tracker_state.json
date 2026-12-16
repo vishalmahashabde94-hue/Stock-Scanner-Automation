@@ -123,7 +123,7 @@
       "signal_date": "2026-12-07",
       "entry_price": 1940.0,
       "peak_pct": 0.41,
-      "trough_pct": -2.59,
+      "trough_pct": -3.41,
       "checkpoint_reported": false
     },
     {
@@ -159,7 +159,7 @@
       "signal_date": "2026-12-14",
       "entry_price": 2970.4,
       "peak_pct": 1.66,
-      "trough_pct": 0.0,
+      "trough_pct": -0.02,
       "checkpoint_reported": false
     },
     {
@@ -168,7 +168,7 @@
       "signal_date": "2026-12-14",
       "entry_price": 526.7,
       "peak_pct": 0.0,
-      "trough_pct": -1.42,
+      "trough_pct": -2.43,
       "checkpoint_reported": false
     }
   ],
