@@ -97,7 +97,7 @@
       "entry_price": 1940.0,
       "peak_pct": 0.41,
       "trough_pct": -4.74,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "NATCOPHARM.NS",
@@ -106,7 +106,7 @@
       "entry_price": 813.35,
       "peak_pct": 9.18,
       "trough_pct": -0.55,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "IONEXCHANG.NS",
@@ -150,7 +150,7 @@
       "signal_date": "2026-12-21",
       "entry_price": 495.45,
       "peak_pct": 0.0,
-      "trough_pct": 0.0,
+      "trough_pct": -2.03,
       "checkpoint_reported": false
     }
   ],
