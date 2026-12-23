@@ -1,24 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "HAVELLS.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-23",
-      "entry_price": 1184.0,
-      "peak_pct": 2.28,
-      "trough_pct": -12.01,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "WIPRO.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-23",
-      "entry_price": 187.29,
-      "peak_pct": 9.08,
-      "trough_pct": -0.85,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "JWL.NS",
       "signal": "Buy Now",
       "signal_date": "2026-11-25",
@@ -60,7 +42,7 @@
       "signal_date": "2026-11-27",
       "entry_price": 3753.9,
       "peak_pct": 3.76,
-      "trough_pct": -3.43,
+      "trough_pct": -5.34,
       "checkpoint_reported": true
     },
     {
@@ -69,7 +51,7 @@
       "signal_date": "2026-11-27",
       "entry_price": 825.7,
       "peak_pct": 0.0,
-      "trough_pct": -20.6,
+      "trough_pct": -21.99,
       "checkpoint_reported": true
     },
     {
@@ -115,7 +97,7 @@
       "entry_price": 264.3,
       "peak_pct": 0.0,
       "trough_pct": -7.59,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "RATEGAIN.NS",
@@ -123,8 +105,8 @@
       "signal_date": "2026-12-08",
       "entry_price": 680.0,
       "peak_pct": 0.0,
-      "trough_pct": -23.49,
-      "checkpoint_reported": false
+      "trough_pct": -26.01,
+      "checkpoint_reported": true
     },
     {
       "symbol": "ENDURANCE.NS",
@@ -151,6 +133,15 @@
       "entry_price": 495.45,
       "peak_pct": 0.0,
       "trough_pct": -2.03,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "KAYNES.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-23",
+      "entry_price": 2710.3,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
@@ -1061,6 +1052,32 @@
       "close_date": "2026-12-21",
       "close_price": 1398.2,
       "final_pct": 1.26,
+      "days_held": 30
+    },
+    {
+      "symbol": "HAVELLS.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-23",
+      "entry_price": 1184.0,
+      "peak_pct": 2.28,
+      "trough_pct": -12.91,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-23",
+      "close_price": 1031.2,
+      "final_pct": -12.91,
+      "days_held": 30
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-23",
+      "entry_price": 187.29,
+      "peak_pct": 9.08,
+      "trough_pct": -0.85,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-23",
+      "close_price": 186.58,
+      "final_pct": -0.38,
       "days_held": 30
     }
   ],
