@@ -1,33 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "JWL.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-25",
-      "entry_price": 222.46,
-      "peak_pct": 7.3,
-      "trough_pct": -16.66,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "INFY.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-25",
-      "entry_price": 1130.0,
-      "peak_pct": 10.87,
-      "trough_pct": -4.12,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "VBL.NS",
-      "signal": "Aggressive Accumulation",
-      "signal_date": "2026-11-25",
-      "entry_price": 437.1,
-      "peak_pct": 2.24,
-      "trough_pct": -5.35,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "BLS.NS",
       "signal": "Accumulate",
       "signal_date": "2026-11-26",
@@ -1078,6 +1051,45 @@
       "close_date": "2026-12-23",
       "close_price": 186.58,
       "final_pct": -0.38,
+      "days_held": 30
+    },
+    {
+      "symbol": "JWL.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-25",
+      "entry_price": 222.46,
+      "peak_pct": 7.3,
+      "trough_pct": -16.66,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-25",
+      "close_price": 195.94,
+      "final_pct": -11.92,
+      "days_held": 30
+    },
+    {
+      "symbol": "INFY.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-25",
+      "entry_price": 1130.0,
+      "peak_pct": 10.87,
+      "trough_pct": -4.12,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-25",
+      "close_price": 1083.5,
+      "final_pct": -4.12,
+      "days_held": 30
+    },
+    {
+      "symbol": "VBL.NS",
+      "signal": "Aggressive Accumulation",
+      "signal_date": "2026-11-25",
+      "entry_price": 437.1,
+      "peak_pct": 2.24,
+      "trough_pct": -5.35,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-25",
+      "close_price": 418.2,
+      "final_pct": -4.32,
       "days_held": 30
     }
   ],
