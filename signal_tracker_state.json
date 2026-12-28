@@ -61,7 +61,7 @@
       "entry_price": 2970.4,
       "peak_pct": 1.75,
       "trough_pct": -3.83,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "BALUFORGE.NS",
@@ -70,7 +70,7 @@
       "entry_price": 526.7,
       "peak_pct": 0.0,
       "trough_pct": -11.43,
-      "checkpoint_reported": false
+      "checkpoint_reported": true
     },
     {
       "symbol": "TRITURBINE.NS",
