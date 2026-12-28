@@ -1,33 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "BLS.NS",
-      "signal": "Accumulate",
-      "signal_date": "2026-11-26",
-      "entry_price": 220.44,
-      "peak_pct": 32.46,
-      "trough_pct": -2.37,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "KEI.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-27",
-      "entry_price": 3753.9,
-      "peak_pct": 3.76,
-      "trough_pct": -6.17,
-      "checkpoint_reported": true
-    },
-    {
-      "symbol": "WAAREERTL.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-11-27",
-      "entry_price": 825.7,
-      "peak_pct": 0.0,
-      "trough_pct": -25.31,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "METROBRAND.NS",
       "signal": "Buy Now",
       "signal_date": "2026-12-02",
@@ -42,7 +15,7 @@
       "signal_date": "2026-12-03",
       "entry_price": 505.25,
       "peak_pct": 0.0,
-      "trough_pct": -5.97,
+      "trough_pct": -6.15,
       "checkpoint_reported": true
     },
     {
@@ -78,7 +51,7 @@
       "signal_date": "2026-12-08",
       "entry_price": 680.0,
       "peak_pct": 0.0,
-      "trough_pct": -26.23,
+      "trough_pct": -27.02,
       "checkpoint_reported": true
     },
     {
@@ -96,7 +69,7 @@
       "signal_date": "2026-12-14",
       "entry_price": 526.7,
       "peak_pct": 0.0,
-      "trough_pct": -8.71,
+      "trough_pct": -11.43,
       "checkpoint_reported": false
     },
     {
@@ -113,7 +86,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-12-23",
       "entry_price": 2710.3,
-      "peak_pct": 0.0,
+      "peak_pct": 0.51,
       "trough_pct": -1.0,
       "checkpoint_reported": false
     }
@@ -1091,6 +1064,45 @@
       "close_price": 418.2,
       "final_pct": -4.32,
       "days_held": 30
+    },
+    {
+      "symbol": "BLS.NS",
+      "signal": "Accumulate",
+      "signal_date": "2026-11-26",
+      "entry_price": 220.44,
+      "peak_pct": 32.46,
+      "trough_pct": -2.37,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-28",
+      "close_price": 274.27,
+      "final_pct": 24.42,
+      "days_held": 32
+    },
+    {
+      "symbol": "KEI.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-27",
+      "entry_price": 3753.9,
+      "peak_pct": 3.76,
+      "trough_pct": -7.96,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-28",
+      "close_price": 3455.0,
+      "final_pct": -7.96,
+      "days_held": 31
+    },
+    {
+      "symbol": "WAAREERTL.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-11-27",
+      "entry_price": 825.7,
+      "peak_pct": 0.0,
+      "trough_pct": -26.88,
+      "checkpoint_reported": true,
+      "close_date": "2026-12-28",
+      "close_price": 603.75,
+      "final_pct": -26.88,
+      "days_held": 31
     }
   ],
   "schema_version": 3
