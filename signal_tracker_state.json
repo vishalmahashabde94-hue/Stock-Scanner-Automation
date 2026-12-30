@@ -6,7 +6,7 @@
       "signal_date": "2026-12-02",
       "entry_price": 826.3,
       "peak_pct": 2.26,
-      "trough_pct": -4.07,
+      "trough_pct": -4.34,
       "checkpoint_reported": true
     },
     {
@@ -69,7 +69,7 @@
       "signal_date": "2026-12-14",
       "entry_price": 526.7,
       "peak_pct": 0.0,
-      "trough_pct": -15.82,
+      "trough_pct": -16.27,
       "checkpoint_reported": true
     },
     {
@@ -78,7 +78,7 @@
       "signal_date": "2026-12-21",
       "entry_price": 495.45,
       "peak_pct": 0.0,
-      "trough_pct": -4.13,
+      "trough_pct": -4.87,
       "checkpoint_reported": false
     },
     {
@@ -87,7 +87,25 @@
       "signal_date": "2026-12-23",
       "entry_price": 2710.3,
       "peak_pct": 0.51,
-      "trough_pct": -13.15,
+      "trough_pct": -14.11,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "HBLENGINE.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-30",
+      "entry_price": 761.0,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-30",
+      "entry_price": 385.0,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
