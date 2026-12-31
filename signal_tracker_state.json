@@ -59,7 +59,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-12-14",
       "entry_price": 2970.4,
-      "peak_pct": 5.32,
+      "peak_pct": 6.0,
       "trough_pct": -3.83,
       "checkpoint_reported": true
     },
@@ -87,7 +87,7 @@
       "signal_date": "2026-12-23",
       "entry_price": 2710.3,
       "peak_pct": 0.51,
-      "trough_pct": -14.63,
+      "trough_pct": -14.73,
       "checkpoint_reported": false
     },
     {
@@ -104,7 +104,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-12-30",
       "entry_price": 385.0,
-      "peak_pct": 0.08,
+      "peak_pct": 0.52,
       "trough_pct": 0.0,
       "checkpoint_reported": false
     },
@@ -113,7 +113,7 @@
       "signal": "Buy Now",
       "signal_date": "2026-12-31",
       "entry_price": 7262.5,
-      "peak_pct": 0.0,
+      "peak_pct": 0.52,
       "trough_pct": 0.0,
       "checkpoint_reported": false
     }
