@@ -1,15 +1,6 @@
 {
   "tracking": [
     {
-      "symbol": "JSWENERGY.NS",
-      "signal": "Buy Now",
-      "signal_date": "2026-12-03",
-      "entry_price": 505.25,
-      "peak_pct": 0.0,
-      "trough_pct": -6.34,
-      "checkpoint_reported": true
-    },
-    {
       "symbol": "MAZDOCK.NS",
       "signal": "Accumulate",
       "signal_date": "2026-12-07",
@@ -106,6 +97,15 @@
       "entry_price": 7262.5,
       "peak_pct": 0.52,
       "trough_pct": -0.29,
+      "checkpoint_reported": false
+    },
+    {
+      "symbol": "SMLMAH.NS",
+      "signal": "Buy Now",
+      "signal_date": "2027-01-02",
+      "entry_price": 4091.9,
+      "peak_pct": 0.0,
+      "trough_pct": 0.0,
       "checkpoint_reported": false
     }
   ],
@@ -1133,6 +1133,19 @@
       "close_date": "2027-01-01",
       "close_price": 808.35,
       "final_pct": -2.17,
+      "days_held": 30
+    },
+    {
+      "symbol": "JSWENERGY.NS",
+      "signal": "Buy Now",
+      "signal_date": "2026-12-03",
+      "entry_price": 505.25,
+      "peak_pct": 0.0,
+      "trough_pct": -6.34,
+      "checkpoint_reported": true,
+      "close_date": "2027-01-02",
+      "close_price": 487.6,
+      "final_pct": -3.49,
       "days_held": 30
     }
   ],
